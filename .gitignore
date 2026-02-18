@@ -1,0 +1,17 @@
+node_modules
+dist
+build
+.env
+
+node_modules
+frontend-turnos/node_modules
+
+dist
+build
+frontend-turnos/dist
+
+.env
+
+package-lock-Laptop.json
+package-Laptop.json
+vite.config-Laptop.js
